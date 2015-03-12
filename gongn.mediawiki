@@ -59,19 +59,5 @@ Porciones: 4
 
 
 
-=requete marcado=
 
-<code>from nltk import corpus</code>
-
-*madre
-
-
-*padre
-
-[http://es.wikipedia.org/wiki/Ayuda:C%C3%B3mo_se_edita_una_p%C3%A1gina]
-
-
-Visita la página [http://www.ucm.es].
-Visita la página de la [http://www.ucm.es Universidad
-Complutense de Madrid]
-[[File:http://en.wikipedia.org/wiki/Paella#/media/File:Paella_de_marisco_01.jpg]]
+[http://www.comedera.com/como-hacer-paella-de-marisco/# Más información].
