@@ -1,0 +1,25 @@
+=Cómo hacer una increíble paella de marisco=
+<code>BY DANIEL</code>
+
+La '''paella de marisco''', conocida también como arroz a la marinera, es uno de los platos más deliciosos que existen en todo el planeta tierra. Además de ser una de las banderas de la '''cocina española''' ¿Lo mejor de todo? Tú puedes hacerla en casa sin ninguna dificultad, siempre y cuando tengas los ingredientes y sigas las instrucciones. No hay secretos, no hay ases debajo de la manga.
+
+Hacer una buena paella de marisco requiere tener un par de cosas clave: '''buenos frutos de mar''' y atención en todo el proceso de cocción, nada de distracciones mirando el teléfono móvil mientras la preparas.
+
+
+
+=requete marcado=
+
+<code>from nltk import corpus</code>
+
+*madre
+
+
+*padre
+
+[http://es.wikipedia.org/wiki/Ayuda:C%C3%B3mo_se_edita_una_p%C3%A1gina]
+
+
+Visita la página [http://www.ucm.es].
+Visita la página de la [http://www.ucm.es Universidad
+Complutense de Madrid]
+[[File:http://en.wikipedia.org/wiki/Paella#/media/File:Paella_de_marisco_01.jpg]]
